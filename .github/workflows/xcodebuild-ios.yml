@@ -13,7 +13,7 @@ on:
 jobs:
   build:
     name: build
-    runs-on: macOS-latest
+    runs-on: macarm-xcode-27
     strategy:
       matrix:
         scheme: ["CBL_ObjC", "CBL_Swift"]
